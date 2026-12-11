@@ -7,7 +7,7 @@
 </div>
 
 ```console
-obiwan@obi1web3:~$ git clone [https://github.com/Obi1Web3/delphi-evidence-miner.git](https://github.com/Obi1Web3/delphi-evidence-miner.git)
+obiwan@obi1web3:~$ git clone https://github.com/Obi1Web3/delphi-evidence-miner.git
 Cloning into 'delphi-evidence-miner'...
 remote: Enumerating objects: 95, done.
 Receiving objects: 100% (95/95), done.
